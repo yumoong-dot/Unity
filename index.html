@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Moon Yu | XR / Unity Developer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description"
+          content="Independent XR / Unity developer creating high-quality shaders, VFX and immersive experiences for VisionOS, VR and games." />
+    <style>
+        :root {
+            --bg: #05070b;
+            --card: #111827;
+            --accent: #38bdf8;
+            --accent-soft: rgba(56, 189, 248, 0.1);
+            --text: #e5e7eb;
+            --muted: #9ca3af;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            background: radial-gradient(circle at top, #111827 0, #020617 60%);
+            color: var(--text);
+        }
+
+        .page {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 32px 16px 64px;
+        }
+
+        header {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 32px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .logo-circle {
+            width: 56px;
+            height: 56px;
+            border-radius: 999px;
+            background: radial-gradient(circle at 30% 20%, #38bdf8, #1d4ed8);
+            box-shadow: 0 0 24px rgba(56, 189, 248, 0.55);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 1.6rem;
+            letter-spacing: 0.03em;
+        }
+
+        .tagline {
+            margin: 2px 0 0;
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+
+        nav {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            font-size: 0.9rem;
+            text-decoration: none;
+            color: var(--muted);
+            padding: 6px 10px;
+            border-radius: 999px;
+            border: 1px solid rgba(148, 163, 184, 0.3);
+        }
+
+        nav a:hover {
+            color: var(--accent);
+            border-color: var(--accent);
+            background: var(--accent-soft);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: minmax(0, 2fr) minmax(0, 1.4fr);
+            gap: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+        }
+
+        .card {
+            background: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.85));
+            border-radius: 18px;
+            padding: 18px 18px 20px;
+            border: 1px solid rgba(148, 163, 184, 0.25);
+            box-shadow: 0 18px 40px rgba(15, 23, 42, 0.7);
+        }
+
+        .card h2 {
+            margin: 0 0 10px;
+            font-size: 1.1rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--muted);
+        }
+
+        .card h2 span {
+            color: var(--accent);
+        }
+
+        .card p {
+            margin: 0 0 10px;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            background: var(--accent-soft);
+            font-size: 0.8rem;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        .pill-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 999px;
+            background: var(--accent);
+            box-shadow: 0 0 8px rgba(56, 189, 248, 0.8);
+        }
+
+        ul {
+            margin: 6px 0 0;
+            padding-left: 18px;
+        }
+
+        li {
+            margin-bottom: 4px;
+            font-size: 0.9rem;
+        }
+
+        .badge-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 6px;
+        }
+
+        .badge {
+            font-size: 0.8rem;
+            padding: 3px 8px;
+            border-radius: 999px;
+            background: rgba(15, 23, 42, 0.9);
+            border: 1px solid rgba(148, 163, 184, 0.4);
+            color: var(--muted);
+        }
+
+        .contact-list {
+            list-style: none;
+            padding-left: 0;
+            margin-top: 6px;
+        }
+
+        .contact-list li {
+            margin-bottom: 4px;
+        }
+
+        .contact-list a {
+            color: var(--accent);
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .contact-list a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 32px;
+            font-size: 0.8rem;
+            color: var(--muted);
+            text-align: center;
+        }
+
+        .cn-note {
+            margin-top: 6px;
+            font-size: 0.85rem;
+            color: var(--muted);
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+    <header>
+        <div class="brand">
+            <div class="logo-circle"></div>
+            <div>
+                <h1>Moon Yu</h1>
+                <p class="tagline">XR / Unity Technical Artist · Shaders · VFX · VisionOS</p>
+            </div>
+        </div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#assets">Unity Assets</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="grid">
+        <!-- About -->
+        <section class="card" id="about">
+            <h2><span>About</span> / Studio</h2>
+            <div class="pill">
+                <span class="pill-dot"></span>
+                Independent XR / Unity creator
+            </div>
+            <p>
+                I am an independent XR / Unity developer and technical artist focused on
+                high-quality shaders, VFX and immersive experiences for VisionOS, VR and
+                interactive installations.
+            </p>
+            <p>
+                My work includes real-time holographic materials, volumetric and stylized
+                VFX, and large-scale mixed reality experiences for cultural, entertainment
+                and exhibition projects.
+            </p>
+            <p class="cn-note">
+                （中文说明）独立 XR / Unity 技术美术，专注 VisionOS / VR / 互动展陈项目，
+                包括全息材质、特效以及大空间 MR 体验。
+            </p>
+        </section>
+
+        <!-- Contact -->
+        <section class="card" id="contact">
+            <h2><span>Contact</span> / Links</h2>
+            <p>If you have any questions about my Unity assets or XR work, feel free to reach out.</p>
+            <ul class="contact-list">
+                <li>Email: <a href="mailto:your-email@example.com">your-email@example.com</a></li>
+                <li>GitHub: <a href="https://github.com/yourname" target="_blank">https://github.com/yourname</a></li>
+                <!-- 如果你有 B 站 / 小红书主页，可以加在这里 -->
+                <!-- <li>Bilibili: <a href="https://space.bilibili.com/xxxxx" target="_blank">My channel</a></li> -->
+            </ul>
+            <div class="badge-row">
+                <span class="badge">Unity 6 / URP</span>
+                <span class="badge">VisionOS / Apple Vision Pro</span>
+                <span class="badge">Shaders & VFX</span>
+            </div>
+        </section>
+    </div>
+
+    <!-- Assets -->
+    <section class="card" id="assets" style="margin-top:20px;">
+        <h2><span>Unity</span> Assets</h2>
+        <p>
+            I publish small, production-ready tools and visual assets for Unity developers,
+            with a focus on URP and XR-ready workflows.
+        </p>
+        <ul>
+            <li><strong>Holographic / Glitch Materials</strong> – stylized screen and sci-fi materials, suitable for URP and VisionOS.</li>
+            <li><strong>VFX & Shader Experiments</strong> – experimental materials for mixed reality, volumetric and stylized rendering.</li>
+        </ul>
+        <p style="margin-top:8px;font-size:0.88rem;color:#9ca3af;">
+            This site is primarily used as the official homepage for my Unity Publisher profile.
+        </p>
+    </section>
+
+    <footer>
+        © <span id="year"></span> Moon Yu · XR / Unity Developer
+    </footer>
+</div>
+
+<script>
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
